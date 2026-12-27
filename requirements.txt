@@ -1,0 +1,6 @@
+# Python 3.11 — direct dependencies tested in labqms-ai
+streamlit==1.69.0
+pydantic==2.14.4
+google-genai==3.12.0
+python-dotenv==1.2.5
+pytest==9.2.0

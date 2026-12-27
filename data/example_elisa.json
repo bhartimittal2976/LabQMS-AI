@@ -1,0 +1,16 @@
+{
+  "title": "SYNTHETIC EXAMPLE — Vaccine antigen ELISA",
+  "scientist_name": "Alex Example",
+  "experiment_date": "2026-01-15",
+  "project_name": "Synthetic vaccine documentation demo",
+  "sop_reference": "DEMO-ELISA-001",
+  "sop_version": "1.0",
+  "sample_ids": ["SIM-001", "SIM-002"],
+  "reagents": [{"name": "Simulated ELISA detection reagent", "lot_number": null}],
+  "equipment_ids": [],
+  "objective": "Compare two simulated vaccine antigen ELISA readings.",
+  "original_notes": "Synthetic data only. Compare two simulated vaccine antigen ELISA readings.\nReagent: Simulated ELISA detection reagent. Reagent lot number and equipment ID missing from the mock log.\nImport simulated plate readings. Compare sample entries in the mock report.\nSimulated absorbance values at 450 nm were 0.82 for SIM-001 and 0.34 for SIM-002.\nNo procedural deviations recorded in this simulation.",
+  "procedure": ["Import simulated plate readings.", "Compare sample entries in the mock report."],
+  "results_and_observations": "Simulated absorbance values at 450 nm were 0.82 for SIM-001 and 0.34 for SIM-002.",
+  "deviations_from_sop": "No procedural deviations recorded in this simulation."
+}
